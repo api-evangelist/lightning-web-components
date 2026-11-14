@@ -17,6 +17,12 @@ artifacts:
   conventions/lightning-web-components-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/lightning-web-components-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/lightning-web-components-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/lightning-web-components-error-codes.yml:
     method: searched
     evidence: declared in the artifact
@@ -29,7 +35,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -95,6 +101,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/lightning-web-components-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -110,6 +119,9 @@ artifacts:
   plans/lightning-web-components-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/lightning-web-components-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/lightning-web-components-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -124,6 +136,9 @@ artifacts:
     evidence: declared in the artifact
   security/lightning-web-components-vulnerability-disclosure.yml:
     method: searched
+    evidence: declared in the artifact
+  terms/lightning-web-components-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/lightning-web-components-well-known.yml:
     method: unknown
